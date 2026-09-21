@@ -10,9 +10,9 @@ import { SlideshowConfig } from './types';
 export const SITE_ORIGIN = 'https://maxghenis.com';
 export const SLIDES_BASE_PATH = '/slides';
 
-/** Canonical public URL for a slideshow, e.g. https://maxghenis.com/slides/how-sure-are-the-pros/ */
+/** Canonical public URL for a slideshow, e.g. https://maxghenis.com/slides/how-sure-are-the-pros */
 export function slideshowCanonicalUrl(id: string): string {
-  return `${SITE_ORIGIN}${SLIDES_BASE_PATH}/${id}/`;
+  return `${SITE_ORIGIN}${SLIDES_BASE_PATH}/${id}`;
 }
 
 /** Absolute URL of the static social-card image for a deck (public/og/<id>.png). */
