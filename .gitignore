@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.DS_Store
+.vercel
+.env.local
+.gitnexus
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+.env*.local
+slideshows/*/*.pdf
+.env*
